@@ -1,5 +1,7 @@
 package com.example.splitter.controller;
 
+import com.example.splitter.dto.LoginRequest;
+import com.example.splitter.dto.LoginResponse;
 import com.example.splitter.dto.RegisterRequest;
 import com.example.splitter.dto.UserResponse;
 import com.example.splitter.service.AuthService;
@@ -19,5 +21,10 @@ public class AuthController {
     @PostMapping("/register")
     public ResponseEntity<UserResponse> register(@Valid @RequestBody RegisterRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(request));
+    }
+
+    @PostMapping("/login")
+    public ResponseEntity<LoginResponse> login(@Valid @RequestBody LoginRequest request) {
+        return ResponseEntity.ok(authService.login(request));
     }
 }
