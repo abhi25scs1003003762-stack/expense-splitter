@@ -1,6 +1,8 @@
 # Expense Splitter
 
 A Splitwise-style web app for sharing expenses in a group. Friends add shared expenses, and the app works out **who owes whom** and suggests the **fewest payments** to settle up.
+🔗 **Live demo:** https://expense-splitter-weld-six.vercel.app
+> Hosted on free tiers: the first load may take ~1 minute while the server wakes up.
 
 ![Group page](docs/screenshots/group-balances.png)
 
